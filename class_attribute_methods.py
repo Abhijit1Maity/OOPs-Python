@@ -1,6 +1,6 @@
 class Car:
     a=12 #attribute
-    def hello(): #methods
+    def hello(): # methods
         print("How are you ??")
 
 print (Car.a)
